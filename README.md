@@ -78,6 +78,13 @@ npm install --ignore-scripts
 npm run check
 ```
 
+## Going Live & Distribution
+
+- **Live Qualification Harness:** Copy `.env.example` to `.env`, add credentials for any provider, and run `npm run live:smoke -- --list` or `npm run live:smoke -- --only=groq-cloud,stripe --update-catalog`.
+- **Qualification Playbook:** [docs/qualification-playbook.md](docs/qualification-playbook.md) (all 37 sandbox URLs, env vars, and commands)
+- **Deployment Kits:** [deploy/README.md](deploy/README.md) (Docker, Docker Compose, Cloudflare Workers, Amazon Connect SAM, LiveKit SIP)
+- **Partner Marketplace Submission Packs:** [docs/marketplace-submissions/README.md](docs/marketplace-submissions/README.md) (Zapier, n8n, Make, Twilio, HubSpot, Shopify, Salesforce, Genesys)
+
 ## Verification Status
 
 Every package in this repository is **contract-tested** (automated unit, protocol, codec, and signature tests pass in CI without making billable API calls). Live carrier, sandbox, or third-party marketplace qualification is tracked separately per provider.

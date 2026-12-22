@@ -1,0 +1,239 @@
+name: giggy-agent-integrations
+
+services:
+  # Profile: external-brain (OpenAI-compatible SSE proxy servers for Giggy Voice Agents)
+  groq-brain:
+    profiles: ["external-brain"]
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    env_file: ../.env
+    environment:
+      INTEGRATION_PACKAGE: "@giggy-integrations/groq-cloud"
+      PORT: "8787"
+    ports:
+      - "8787:8787"
+    restart: unless-stopped
+
+  together-brain:
+    profiles: ["external-brain"]
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    env_file: ../.env
+    environment:
+      INTEGRATION_PACKAGE: "@giggy-integrations/together-ai"
+      PORT: "8788"
+    ports:
+      - "8788:8788"
+    restart: unless-stopped
+
+  sambanova-brain:
+    profiles: ["external-brain"]
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    env_file: ../.env
+    environment:
+      INTEGRATION_PACKAGE: "@giggy-integrations/sambanova-cloud"
+      PORT: "8789"
+    ports:
+      - "8789:8789"
+    restart: unless-stopped
+
+  # Profile: telephony (carrier media-bridge and contact-center adapters)
+  # Note: carrier WebSocket adapters print library usage until wired to your WS runtime.
+  twilio-adapter:
+    profiles: ["telephony"]
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    env_file: ../.env
+    environment:
+      INTEGRATION_PACKAGE: "@giggy-integrations/twilio"
+      PORT: "8801"
+    restart: "no"
+
+  telnyx-adapter:
+    profiles: ["telephony"]
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    env_file: ../.env
+    environment:
+      INTEGRATION_PACKAGE: "@giggy-integrations/telnyx"
+      PORT: "8802"
+    restart: "no"
+
+  vonage-adapter:
+    profiles: ["telephony"]
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    env_file: ../.env
+    environment:
+      INTEGRATION_PACKAGE: "@giggy-integrations/vonage"
+      PORT: "8803"
+    restart: "no"
+
+  plivo-adapter:
+    profiles: ["telephony"]
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    env_file: ../.env
+    environment:
+      INTEGRATION_PACKAGE: "@giggy-integrations/plivo"
+      PORT: "8804"
+    restart: "no"
+
+  exotel-adapter:
+    profiles: ["telephony"]
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    env_file: ../.env
+    environment:
+      INTEGRATION_PACKAGE: "@giggy-integrations/exotel"
+      PORT: "8805"
+    restart: "no"
+
+  ozonetel-adapter:
+    profiles: ["telephony"]
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    env_file: ../.env
+    environment:
+      INTEGRATION_PACKAGE: "@giggy-integrations/ozonetel"
+      PORT: "8806"
+    restart: "no"
+
+  genesys-adapter:
+    profiles: ["telephony"]
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    env_file: ../.env
+    environment:
+      INTEGRATION_PACKAGE: "@giggy-integrations/genesys"
+      PORT: "8807"
+    restart: "no"
+
+  # Profile: mcp-tools (MCP JSON-RPC + webhook HTTP servers)
+  stripe-tools:
+    profiles: ["mcp-tools"]
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    env_file: ../.env
+    environment:
+      INTEGRATION_PACKAGE: "@giggy-integrations/stripe"
+      PORT: "8901"
+    ports:
+      - "8901:8901"
+    restart: unless-stopped
+
+  shopify-tools:
+    profiles: ["mcp-tools"]
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    env_file: ../.env
+    environment:
+      INTEGRATION_PACKAGE: "@giggy-integrations/shopify"
+      PORT: "8902"
+    ports:
+      - "8902:8902"
+    restart: unless-stopped
+
+  hubspot-tools:
+    profiles: ["mcp-tools"]
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    env_file: ../.env
+    environment:
+      INTEGRATION_PACKAGE: "@giggy-integrations/hubspot"
+      PORT: "8903"
+    ports:
+      - "8903:8903"
+    restart: unless-stopped
+
+  calcom-tools:
+    profiles: ["mcp-tools"]
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    env_file: ../.env
+    environment:
+      INTEGRATION_PACKAGE: "@giggy-integrations/calcom"
+      PORT: "8904"
+    ports:
+      - "8904:8904"
+    restart: unless-stopped
+
+  calendly-tools:
+    profiles: ["mcp-tools"]
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    env_file: ../.env
+    environment:
+      INTEGRATION_PACKAGE: "@giggy-integrations/calendly"
+      PORT: "8905"
+    ports:
+      - "8905:8905"
+    restart: unless-stopped
+
+  salesforce-tools:
+    profiles: ["mcp-tools"]
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    env_file: ../.env
+    environment:
+      INTEGRATION_PACKAGE: "@giggy-integrations/salesforce"
+      PORT: "8906"
+    ports:
+      - "8906:8906"
+    restart: unless-stopped
+
+  zendesk-tools:
+    profiles: ["mcp-tools"]
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    env_file: ../.env
+    environment:
+      INTEGRATION_PACKAGE: "@giggy-integrations/zendesk"
+      PORT: "8907"
+    ports:
+      - "8907:8907"
+    restart: unless-stopped
+
+  slack-tools:
+    profiles: ["mcp-tools"]
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    env_file: ../.env
+    environment:
+      INTEGRATION_PACKAGE: "@giggy-integrations/slack"
+      PORT: "8908"
+    ports:
+      - "8908:8908"
+    restart: unless-stopped
+
+  supabase-tools:
+    profiles: ["mcp-tools"]
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    env_file: ../.env
+    environment:
+      INTEGRATION_PACKAGE: "@giggy-integrations/supabase"
+      PORT: "8909"
+    ports:
+      - "8909:8909"
+    restart: unless-stopped
