@@ -153,7 +153,8 @@ function printLibraryUsage(target) {
 export async function startIntegration({
   packageName = process.env.INTEGRATION_PACKAGE,
   port = parsePort(),
-  host = process.env.HOST || '0.0.0.0'
+  host = process.env.HOST || '0.0.0.0',
+  registerSignalHandlers = isMainModule
 } = {}) {
   const target = resolvePackageTarget(packageName);
 
@@ -189,16 +190,20 @@ export async function startIntegration({
     server.listen(port, host, () => resolve());
   });
 
-  console.log(`Listening: ${target.packageName} (${target.kind}) on http://${host}:${port}`);
+  const address = server.address();
+  const boundPort = typeof address === 'object' && address !== null ? address.port : port;
+  console.log(`Listening: ${target.packageName} (${target.kind}) on http://${host}:${boundPort}`);
 
-  const shutdown = (signal) => {
-    console.log(`Received ${signal}, shutting down ${target.packageName}`);
-    server.close(() => process.exit(0));
-  };
-  process.once('SIGTERM', () => shutdown('SIGTERM'));
-  process.once('SIGINT', () => shutdown('SIGINT'));
+  if (registerSignalHandlers) {
+    const shutdown = (signal) => {
+      console.log(`Received ${signal}, shutting down ${target.packageName}`);
+      server.close(() => process.exit(0));
+    };
+    process.once('SIGTERM', () => shutdown('SIGTERM'));
+    process.once('SIGINT', () => shutdown('SIGINT'));
+  }
 
-  return { mode: 'server', target, server, host, port };
+  return { mode: 'server', target, server, host, port: boundPort };
 }
 
 const isMainModule =

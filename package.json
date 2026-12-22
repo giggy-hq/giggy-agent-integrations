@@ -26,7 +26,7 @@
   ],
   "scripts": {
     "test": "node scripts/run-all-tests.mjs",
-    "test:infra": "node --test scripts/live-smoke.test.mjs deploy/deploy.test.mjs",
+    "test:infra": "node --test scripts/live-smoke.test.mjs deploy/deploy.test.mjs deploy/e2e-servers.test.mjs",
     "live:smoke": "node scripts/live-smoke.mjs",
     "live:smoke:dry": "node scripts/live-smoke.mjs --dry-run",
     "validate": "node scripts/validate-catalog.mjs",
