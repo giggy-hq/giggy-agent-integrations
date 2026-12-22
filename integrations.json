@@ -1,0 +1,65 @@
+{
+  "version": "1.0.0",
+  "updated": "2026-12-22",
+  "repository": "https://github.com/giggy-hq/giggy-agent-integrations",
+  "giggyApiBase": "https://api.giggy.ai/v1",
+  "giggySttWs": "wss://api.giggy.ai/v1/audio/transcriptions",
+  "total": 37,
+  "categories": [
+    "Automation",
+    "Contact Center & Telephony",
+    "CRM",
+    "Customer Support & CX",
+    "Data Platform",
+    "Inference Provider",
+    "Payment",
+    "Retail",
+    "Scheduling & Communication"
+  ],
+  "integrations": [
+    { "id": "zapier", "name": "Zapier", "category": "Automation", "pattern": "automation", "path": "packages/automation/zapier", "status": "contract-tested" },
+    { "id": "n8n", "name": "n8n", "category": "Automation", "pattern": "automation", "path": "packages/automation/n8n", "status": "contract-tested" },
+    { "id": "make", "name": "Make", "category": "Automation", "pattern": "automation", "path": "packages/automation/make", "status": "contract-tested" },
+
+    { "id": "genesys", "name": "Genesys", "category": "Contact Center & Telephony", "pattern": "telephony", "path": "packages/telephony/genesys", "status": "contract-tested" },
+    { "id": "amazon-connect", "name": "Amazon Connect", "category": "Contact Center & Telephony", "pattern": "telephony", "path": "packages/telephony/amazon-connect", "status": "contract-tested" },
+    { "id": "five9", "name": "Five9", "category": "Contact Center & Telephony", "pattern": "telephony", "path": "packages/telephony/five9", "status": "contract-tested" },
+    { "id": "nice", "name": "NiCE", "category": "Contact Center & Telephony", "pattern": "telephony", "path": "packages/telephony/nice", "status": "contract-tested" },
+    { "id": "twilio", "name": "Twilio", "category": "Contact Center & Telephony", "pattern": "telephony", "path": "packages/telephony/twilio", "status": "contract-tested" },
+    { "id": "exotel", "name": "Exotel", "category": "Contact Center & Telephony", "pattern": "telephony", "path": "packages/telephony/exotel", "status": "contract-tested" },
+    { "id": "ozonetel", "name": "Ozonetel", "category": "Contact Center & Telephony", "pattern": "telephony", "path": "packages/telephony/ozonetel", "status": "contract-tested" },
+    { "id": "telnyx", "name": "Telnyx", "category": "Contact Center & Telephony", "pattern": "telephony", "path": "packages/telephony/telnyx", "status": "contract-tested" },
+    { "id": "vonage", "name": "Vonage", "category": "Contact Center & Telephony", "pattern": "telephony", "path": "packages/telephony/vonage", "status": "contract-tested" },
+    { "id": "plivo", "name": "Plivo", "category": "Contact Center & Telephony", "pattern": "telephony", "path": "packages/telephony/plivo", "status": "contract-tested" },
+    { "id": "sip-trunking", "name": "SIP Trunking", "category": "Contact Center & Telephony", "pattern": "telephony", "path": "packages/telephony/sip-trunking", "status": "contract-tested" },
+
+    { "id": "jotform", "name": "Jotform", "category": "CRM", "pattern": "tools-webhook", "path": "packages/crm/jotform", "status": "contract-tested" },
+    { "id": "zoho", "name": "Zoho", "category": "CRM", "pattern": "tools-webhook", "path": "packages/crm/zoho", "status": "contract-tested" },
+    { "id": "salesforce", "name": "Salesforce", "category": "CRM", "pattern": "tools-webhook", "path": "packages/crm/salesforce", "status": "contract-tested" },
+    { "id": "pipedrive", "name": "Pipedrive", "category": "CRM", "pattern": "tools-webhook", "path": "packages/crm/pipedrive", "status": "contract-tested" },
+    { "id": "monday", "name": "Monday.com", "category": "CRM", "pattern": "tools-webhook", "path": "packages/crm/monday", "status": "contract-tested" },
+
+    { "id": "zendesk", "name": "Zendesk", "category": "Customer Support & CX", "pattern": "tools-webhook", "path": "packages/support/zendesk", "status": "contract-tested" },
+    { "id": "servicenow", "name": "ServiceNow", "category": "Customer Support & CX", "pattern": "tools-webhook", "path": "packages/support/servicenow", "status": "contract-tested" },
+
+    { "id": "asana", "name": "Asana", "category": "Data Platform", "pattern": "tools-webhook", "path": "packages/data-platforms/asana", "status": "contract-tested" },
+    { "id": "palantir-foundry", "name": "Palantir Foundry", "category": "Data Platform", "pattern": "tools-webhook", "path": "packages/data-platforms/palantir-foundry", "status": "contract-tested" },
+    { "id": "airtable", "name": "Airtable", "category": "Data Platform", "pattern": "tools-webhook", "path": "packages/data-platforms/airtable", "status": "contract-tested" },
+
+    { "id": "together-ai", "name": "Together AI", "category": "Inference Provider", "pattern": "external-brain", "path": "packages/inference/together-ai", "status": "contract-tested" },
+    { "id": "sambanova-cloud", "name": "SambaNova Cloud", "category": "Inference Provider", "pattern": "external-brain", "path": "packages/inference/sambanova-cloud", "status": "contract-tested" },
+    { "id": "groq-cloud", "name": "Groq Cloud", "category": "Inference Provider", "pattern": "external-brain", "path": "packages/inference/groq-cloud", "status": "contract-tested" },
+    { "id": "cloudflare-workers", "name": "Cloudflare Workers", "category": "Inference Provider", "pattern": "external-brain", "path": "packages/inference/cloudflare-workers", "status": "contract-tested" },
+
+    { "id": "stripe", "name": "Stripe", "category": "Payment", "pattern": "tools-webhook", "path": "packages/payments/stripe", "status": "contract-tested" },
+    { "id": "shopify", "name": "Shopify", "category": "Retail", "pattern": "tools-webhook", "path": "packages/retail/shopify", "status": "contract-tested" },
+
+    { "id": "supabase", "name": "Supabase", "category": "Scheduling & Communication", "pattern": "tools-webhook", "path": "packages/scheduling-comms/supabase", "status": "contract-tested" },
+    { "id": "slack", "name": "Slack", "category": "Scheduling & Communication", "pattern": "tools-webhook", "path": "packages/scheduling-comms/slack", "status": "contract-tested" },
+    { "id": "mailchimp", "name": "Mailchimp", "category": "Scheduling & Communication", "pattern": "tools-webhook", "path": "packages/scheduling-comms/mailchimp", "status": "contract-tested" },
+    { "id": "calendly", "name": "Calendly", "category": "Scheduling & Communication", "pattern": "tools-webhook", "path": "packages/scheduling-comms/calendly", "status": "contract-tested" },
+    { "id": "calcom", "name": "Cal.com", "category": "Scheduling & Communication", "pattern": "tools-webhook", "path": "packages/scheduling-comms/calcom", "status": "contract-tested" },
+    { "id": "docusign", "name": "DocuSign", "category": "Scheduling & Communication", "pattern": "tools-webhook", "path": "packages/scheduling-comms/docusign", "status": "contract-tested" },
+    { "id": "hubspot", "name": "HubSpot", "category": "Scheduling & Communication", "pattern": "tools-webhook", "path": "packages/scheduling-comms/hubspot", "status": "contract-tested" }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "@giggy-integrations/salesforce",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Giggy Voice Agent integration toolkit for Salesforce REST API",
+  "main": "./src/index.mjs",
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "@giggy-integrations/core-tools": "1.0.0"
+  }
+}

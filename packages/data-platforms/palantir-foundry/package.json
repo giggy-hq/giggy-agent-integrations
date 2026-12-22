@@ -1,0 +1,13 @@
+{
+  "name": "@giggy-integrations/palantir-foundry",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Giggy Voice Agent integration toolkit for Palantir Foundry Ontology REST API v2",
+  "main": "./src/index.mjs",
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "@giggy-integrations/core-tools": "1.0.0"
+  }
+}

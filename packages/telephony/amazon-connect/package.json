@@ -1,0 +1,12 @@
+{
+  "name": "@giggy-integrations/amazon-connect",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "@giggy-integrations/core-telephony": "1.0.0"
+  }
+}

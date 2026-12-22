@@ -1,0 +1,75 @@
+{
+  "name": "Giggy Voice Agent - External Brain & Webhook Workflow",
+  "nodes": [
+    {
+      "id": "webhook-trigger",
+      "name": "Giggy Webhook Trigger",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [240, 300],
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "giggy-voice-agent",
+        "responseMode": "responseNode"
+      }
+    },
+    {
+      "id": "normalize-event",
+      "name": "Normalize Giggy Event",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3,
+      "position": [480, 300],
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            { "name": "event", "value": "={{ $json.body.event || 'session.completed' }}", "type": "string" },
+            { "name": "session_id", "value": "={{ $json.body.session_id || '' }}", "type": "string" },
+            { "name": "transcript", "value": "={{ $json.body.transcript || '' }}", "type": "string" }
+          ]
+        }
+      }
+    },
+    {
+      "id": "giggy-node",
+      "name": "Giggy Speech Action (n8n-nodes-giggy)",
+      "type": "n8n-nodes-giggy.giggy",
+      "typeVersion": 1,
+      "position": [720, 300],
+      "parameters": {
+        "resource": "voiceAgent",
+        "operation": "respond",
+        "sessionId": "={{ $json.session_id }}",
+        "text": "={{ $json.transcript }}"
+      }
+    },
+    {
+      "id": "respond-webhook",
+      "name": "Respond to Giggy",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1,
+      "position": [960, 300],
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ { ok: true, reply: $json.reply || 'Processed by n8n' } }}"
+      }
+    }
+  ],
+  "connections": {
+    "Giggy Webhook Trigger": {
+      "main": [[{ "node": "Normalize Giggy Event", "type": "main", "index": 0 }]]
+    },
+    "Normalize Giggy Event": {
+      "main": [[{ "node": "Giggy Speech Action (n8n-nodes-giggy)", "type": "main", "index": 0 }]]
+    },
+    "Giggy Speech Action (n8n-nodes-giggy)": {
+      "main": [[{ "node": "Respond to Giggy", "type": "main", "index": 0 }]]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "meta": {
+    "communityNode": "n8n-nodes-giggy",
+    "templateSource": "@giggy-integrations/n8n"
+  }
+}

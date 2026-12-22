@@ -1,0 +1,13 @@
+{
+  "name": "@giggy-integrations/cloudflare-workers",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Cloudflare Workers edge External Brain, HMAC webhook verifier, and Giggy TTS/STT gateway.",
+  "main": "./src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  }
+}

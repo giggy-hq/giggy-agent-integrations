@@ -1,0 +1,13 @@
+{
+  "name": "@giggy-integrations/core-external-brain",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Shared Giggy Voice Agents External Brain (Mode B) SSE adapter for OpenAI-compatible inference providers.",
+  "main": "./src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  }
+}

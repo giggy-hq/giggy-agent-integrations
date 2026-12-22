@@ -1,0 +1,16 @@
+{
+  "name": "@giggy-integrations/groq-cloud",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Giggy Voice Agent External Brain adapter for Groq Cloud (OpenAI-compatible SSE).",
+  "main": "./src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "@giggy-integrations/core-external-brain": "1.0.0"
+  }
+}

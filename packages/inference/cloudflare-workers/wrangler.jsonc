@@ -1,0 +1,13 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "giggy-edge-brain-gateway",
+  "main": "src/index.mjs",
+  "compatibility_date": "2025-09-01",
+  "ai": {
+    "binding": "AI"
+  },
+  "vars": {
+    "WORKERS_AI_MODEL": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "GIGGY_API_BASE": "https://api.giggy.speech"
+  }
+}

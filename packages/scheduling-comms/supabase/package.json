@@ -1,0 +1,16 @@
+{
+  "name": "@giggy-integrations/supabase",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Supabase PostgREST & pgvector RAG toolkit for Giggy Voice Agents.",
+  "main": "./src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "dependencies": {
+    "@giggy-integrations/core-tools": "1.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  }
+}

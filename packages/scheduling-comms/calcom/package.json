@@ -1,0 +1,16 @@
+{
+  "name": "@giggy-integrations/calcom",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Cal.com API v2 scheduling toolkit for Giggy Voice Agents.",
+  "main": "./src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "dependencies": {
+    "@giggy-integrations/core-tools": "1.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  }
+}

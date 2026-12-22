@@ -1,0 +1,13 @@
+{
+  "name": "@giggy-integrations/core-tools",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Shared MCP JSON-RPC tool server, OpenAI function-tool exporter, and HMAC-verified Giggy lifecycle webhook receiver.",
+  "main": "./src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  }
+}

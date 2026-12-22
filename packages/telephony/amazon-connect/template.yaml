@@ -1,0 +1,42 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Transform: AWS::Serverless-2016-10-31
+Description: Giggy Voice Agent bridge for Amazon Connect (SAM skeleton)
+
+Parameters:
+  GiggyApiKey:
+    Type: String
+    NoEcho: true
+    Description: Giggy API key (store in Secrets Manager / SSM for production)
+  GiggyVoiceId:
+    Type: String
+    Description: Giggy Voice ID
+  ConnectInstanceId:
+    Type: String
+    Description: Amazon Connect Instance ID
+  GiggyBridgeWsUrl:
+    Type: String
+    Description: Public WSS endpoint for the Giggy KVS/SIP media bridge
+
+Globals:
+  Function:
+    Runtime: nodejs22.x
+    Timeout: 8
+    MemorySize: 256
+
+Resources:
+  ConnectGiggyBridgeFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      CodeUri: ./
+      Handler: src/index.lambdaHandler
+      Environment:
+        Variables:
+          GIGGY_API_KEY: !Ref GiggyApiKey
+          GIGGY_VOICE_ID: !Ref GiggyVoiceId
+          CONNECT_INSTANCE_ID: !Ref ConnectInstanceId
+          GIGGY_BRIDGE_WS_URL: !Ref GiggyBridgeWsUrl
+
+Outputs:
+  BridgeFunctionArn:
+    Description: ARN of the Amazon Connect Giggy bridge Lambda function
+    Value: !GetAtt ConnectGiggyBridgeFunction.Arn

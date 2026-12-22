@@ -1,0 +1,57 @@
+{
+  "name": "Giggy Voice Agent - Post-Call Webhook Scenario",
+  "flow": [
+    {
+      "id": 1,
+      "module": "gateway:CustomWebHook",
+      "version": 1,
+      "parameters": {
+        "hook": "giggy_voice_agent_events"
+      },
+      "mapper": {},
+      "metadata": {
+        "designer": { "x": 0, "y": 0 }
+      }
+    },
+    {
+      "id": 2,
+      "module": "util:SetVariables",
+      "version": 1,
+      "parameters": {},
+      "mapper": {
+        "variables": [
+          { "name": "event", "scope": "roundtrip", "value": "{{1.event}}" },
+          { "name": "session_id", "scope": "roundtrip", "value": "{{1.session_id}}" },
+          { "name": "summary", "scope": "roundtrip", "value": "{{1.summary}}" },
+          { "name": "caller_number", "scope": "roundtrip", "value": "{{1.caller_number}}" }
+        ]
+      },
+      "metadata": {
+        "designer": { "x": 300, "y": 0 }
+      }
+    },
+    {
+      "id": 3,
+      "module": "gateway:WebhookRespond",
+      "version": 1,
+      "parameters": {},
+      "mapper": {
+        "status": "200",
+        "body": "{\"ok\":true,\"event\":\"{{2.event}}\",\"session_id\":\"{{2.session_id}}\"}"
+      },
+      "metadata": {
+        "designer": { "x": 600, "y": 0 }
+      }
+    }
+  ],
+  "metadata": {
+    "version": 1,
+    "scenario": {
+      "roundtrips": 1,
+      "maxErrors": 3,
+      "autoCommit": true
+    },
+    "exampleReference": "giggy-examples/make",
+    "templateSource": "@giggy-integrations/make"
+  }
+}
