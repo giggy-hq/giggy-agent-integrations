@@ -12,11 +12,11 @@ Status: Contract-tested (mocked responses; live enterprise CCaaS qualification s
 
 ## Exports
 
-- `validateSipUri(uri)` — validates `sip:` / `sips:` URIs and parses scheme, user, host, port, and transport.
-- `buildInboundTrunkConfig(options)` — builds a LiveKit inbound SIP trunk configuration payload.
-- `buildOutboundTrunkConfig(options)` — builds a LiveKit outbound SIP trunk configuration payload.
-- `buildDispatchRuleConfig(options)` — builds a LiveKit SIP dispatch rule (`individual` or `direct`).
-- `createSipAgentConfig(options)` — produces combined LiveKit + Giggy STT/TTS runtime configuration.
+- `validateSipUri(uri)`: validates `sip:` / `sips:` URIs and parses scheme, user, host, port, and transport.
+- `buildInboundTrunkConfig(options)`: builds a LiveKit inbound SIP trunk configuration payload.
+- `buildOutboundTrunkConfig(options)`: builds a LiveKit outbound SIP trunk configuration payload.
+- `buildDispatchRuleConfig(options)`: builds a LiveKit SIP dispatch rule (`individual` or `direct`).
+- `createSipAgentConfig(options)`: produces combined LiveKit + Giggy STT/TTS runtime configuration.
 
 ## Environment Variables
 

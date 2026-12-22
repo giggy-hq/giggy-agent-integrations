@@ -6,16 +6,16 @@ Status: Contract-tested (mocked responses; live provider qualification separate)
 
 ## Tools
 
-- `asana_list_tasks` — List tasks in an Asana project.
-- `asana_create_task` — Create a new task in Asana.
-- `asana_update_task` — Update fields on an existing task.
-- `asana_add_comment` — Add a comment story to a task.
+- `asana_list_tasks`: List tasks in an Asana project.
+- `asana_create_task`: Create a new task in Asana.
+- `asana_update_task`: Update fields on an existing task.
+- `asana_add_comment`: Add a comment story to a task.
 
 ## Environment Variables
 
-- `ASANA_ACCESS_TOKEN` — Asana personal access token or OAuth token.
-- `ASANA_BASE_URL` — API base URL (default `https://app.asana.com/api/1.0`).
-- `GIGGY_WEBHOOK_SECRET` — HMAC-SHA256 secret used to verify Giggy webhooks.
+- `ASANA_ACCESS_TOKEN`: Asana personal access token or OAuth token.
+- `ASANA_BASE_URL`: API base URL (default `https://app.asana.com/api/1.0`).
+- `GIGGY_WEBHOOK_SECRET`: HMAC-SHA256 secret used to verify Giggy webhooks.
 
 ## Usage
 

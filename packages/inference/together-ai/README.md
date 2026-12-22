@@ -8,10 +8,10 @@ Together AI External Brain adapter for Giggy Voice Agents using OpenAI-compatibl
 
 | Variable | Required | Default | Description |
 | --- | --- | --- | --- |
-| `TOGETHER_API_KEY` | Yes | — | API key from Together AI |
+| `TOGETHER_API_KEY` | Yes |: | API key from Together AI |
 | `TOGETHER_BASE_URL` | No | `https://api.together.xyz/v1` | OpenAI-compatible base URL |
 | `TOGETHER_MODEL` | No | `meta-llama/Llama-3.3-70B-Instruct-Turbo` | Default chat completion model |
-| `GIGGY_BRAIN_SECRET` | No | — | Optional Bearer token required on incoming Giggy requests |
+| `GIGGY_BRAIN_SECRET` | No |: | Optional Bearer token required on incoming Giggy requests |
 | `PORT` | No | `8788` | HTTP server port |
 
 ## Usage
@@ -29,9 +29,9 @@ server.listen(Number(process.env.PORT || 8788));
 
 ## Endpoints
 
-- `GET /health` — Health check returning provider metadata and default model
-- `POST /v1/chat/completions` — OpenAI-compatible streaming/non-streaming proxy
-- `POST /giggy/respond` — Giggy Voice Agent alias accepting `transcript` or `messages`
+- `GET /health`: Health check returning provider metadata and default model
+- `POST /v1/chat/completions`: OpenAI-compatible streaming/non-streaming proxy
+- `POST /giggy/respond`: Giggy Voice Agent alias accepting `transcript` or `messages`
 
 ## Tests
 

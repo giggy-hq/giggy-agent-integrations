@@ -6,17 +6,17 @@ Status: Contract-tested (mocked responses; live provider qualification separate)
 
 ## Tools
 
-- `stripe_lookup_customer` — Look up a customer by `customerId` or `email`.
-- `stripe_create_payment_link` — Create a PCI-safe Stripe Payment Link for a `priceId` and `quantity`.
-- `stripe_create_checkout_session` — Create a hosted Stripe Checkout Session (`payment` or `subscription`).
-- `stripe_get_invoice_status` — Fetch the payment status and hosted URL for an invoice.
+- `stripe_lookup_customer`: Look up a customer by `customerId` or `email`.
+- `stripe_create_payment_link`: Create a PCI-safe Stripe Payment Link for a `priceId` and `quantity`.
+- `stripe_create_checkout_session`: Create a hosted Stripe Checkout Session (`payment` or `subscription`).
+- `stripe_get_invoice_status`: Fetch the payment status and hosted URL for an invoice.
 
 ## Environment Variables
 
-- `STRIPE_SECRET_KEY` — Stripe secret API key.
-- `STRIPE_WEBHOOK_SECRET` — Stripe webhook signing secret for `verifyStripeWebhookSignature`.
-- `STRIPE_API_BASE_URL` — Optional override (default `https://api.stripe.com`).
-- `GIGGY_WEBHOOK_SECRET` — Secret used to verify `x-giggy-signature` headers.
+- `STRIPE_SECRET_KEY`: Stripe secret API key.
+- `STRIPE_WEBHOOK_SECRET`: Stripe webhook signing secret for `verifyStripeWebhookSignature`.
+- `STRIPE_API_BASE_URL`: Optional override (default `https://api.stripe.com`).
+- `GIGGY_WEBHOOK_SECRET`: Secret used to verify `x-giggy-signature` headers.
 
 ## Usage
 

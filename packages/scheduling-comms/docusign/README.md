@@ -6,16 +6,16 @@ Status: Contract-tested (mocked responses; live provider qualification separate)
 
 ## Tools
 
-- `docusign_list_templates` — List available eSignature templates in the account.
-- `docusign_create_envelope_from_template` — Create and optionally send an envelope from a template.
-- `docusign_get_envelope_status` — Retrieve the current status of an envelope.
+- `docusign_list_templates`: List available eSignature templates in the account.
+- `docusign_create_envelope_from_template`: Create and optionally send an envelope from a template.
+- `docusign_get_envelope_status`: Retrieve the current status of an envelope.
 
 ## Environment Variables
 
-- `DOCUSIGN_ACCESS_TOKEN` — DocuSign OAuth bearer token.
-- `DOCUSIGN_ACCOUNT_ID` — DocuSign API Account ID.
-- `DOCUSIGN_BASE_PATH` — REST base path (default `https://demo.docusign.net/restapi`).
-- `GIGGY_WEBHOOK_SECRET` — Secret used to verify `x-giggy-signature` headers.
+- `DOCUSIGN_ACCESS_TOKEN`: DocuSign OAuth bearer token.
+- `DOCUSIGN_ACCOUNT_ID`: DocuSign API Account ID.
+- `DOCUSIGN_BASE_PATH`: REST base path (default `https://demo.docusign.net/restapi`).
+- `GIGGY_WEBHOOK_SECRET`: Secret used to verify `x-giggy-signature` headers.
 
 ## Usage
 

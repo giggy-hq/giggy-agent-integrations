@@ -6,17 +6,17 @@ Status: Contract-tested (mocked responses; live provider qualification separate)
 
 ## Tools
 
-- `zendesk_get_ticket` — Retrieve a Zendesk ticket by ID.
-- `zendesk_search_tickets` — Search Zendesk tickets using Zendesk search query syntax.
-- `zendesk_create_ticket` — Create a new support ticket.
-- `zendesk_add_comment` — Add a public or internal comment to an existing ticket.
+- `zendesk_get_ticket`: Retrieve a Zendesk ticket by ID.
+- `zendesk_search_tickets`: Search Zendesk tickets using Zendesk search query syntax.
+- `zendesk_create_ticket`: Create a new support ticket.
+- `zendesk_add_comment`: Add a public or internal comment to an existing ticket.
 
 ## Environment Variables
 
-- `ZENDESK_SUBDOMAIN` — Zendesk account subdomain.
-- `ZENDESK_EMAIL` — Agent email used for API token auth.
-- `ZENDESK_API_TOKEN` — Zendesk API token.
-- `GIGGY_WEBHOOK_SECRET` — HMAC-SHA256 secret used to verify Giggy webhooks.
+- `ZENDESK_SUBDOMAIN`: Zendesk account subdomain.
+- `ZENDESK_EMAIL`: Agent email used for API token auth.
+- `ZENDESK_API_TOKEN`: Zendesk API token.
+- `GIGGY_WEBHOOK_SECRET`: HMAC-SHA256 secret used to verify Giggy webhooks.
 
 ## Usage
 

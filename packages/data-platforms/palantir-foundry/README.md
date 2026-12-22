@@ -6,16 +6,16 @@ Status: Contract-tested (mocked responses; live provider qualification separate)
 
 ## Tools
 
-- `foundry_search_objects` — Search Ontology objects of a given type using a structured filter.
-- `foundry_get_object` — Retrieve a single Ontology object by object type and primary key.
-- `foundry_execute_action` — Apply an Ontology action with parameters.
+- `foundry_search_objects`: Search Ontology objects of a given type using a structured filter.
+- `foundry_get_object`: Retrieve a single Ontology object by object type and primary key.
+- `foundry_execute_action`: Apply an Ontology action with parameters.
 
 ## Environment Variables
 
-- `FOUNDRY_HOSTNAME` — Foundry stack hostname (e.g. `your-stack.palantirfoundry.com`).
-- `FOUNDRY_TOKEN` — Foundry bearer token.
-- `FOUNDRY_ONTOLOGY_RID` — Target Ontology RID.
-- `GIGGY_WEBHOOK_SECRET` — HMAC-SHA256 secret used to verify Giggy webhooks.
+- `FOUNDRY_HOSTNAME`: Foundry stack hostname (e.g. `your-stack.palantirfoundry.com`).
+- `FOUNDRY_TOKEN`: Foundry bearer token.
+- `FOUNDRY_ONTOLOGY_RID`: Target Ontology RID.
+- `GIGGY_WEBHOOK_SECRET`: HMAC-SHA256 secret used to verify Giggy webhooks.
 
 ## Usage
 

@@ -2,7 +2,7 @@
   "name": "@giggy-integrations/core-telephony",
   "version": "1.0.0",
   "type": "module",
-  "description": "Shared telephony audio codec (G.711 u-law / PCM16), resampling, barge-in turn control, and Giggy V25 streaming STT/TTS helpers.",
+  "description": "Shared telephony audio codec (G.711 u-law / PCM16), resampling, barge-in turn control, and Giggy streaming STT/TTS helpers.",
   "main": "./src/index.mjs",
   "exports": {
     ".": "./src/index.mjs"

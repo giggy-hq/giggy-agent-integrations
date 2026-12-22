@@ -6,16 +6,16 @@ Status: Contract-tested (mocked responses; live provider qualification separate)
 
 ## Tools
 
-- `zoho_search_records` — Search records in a Zoho CRM module by criteria or word.
-- `zoho_upsert_lead` — Upsert a Lead record in Zoho CRM.
-- `zoho_log_call` — Log a call activity in Zoho CRM.
-- `zoho_update_deal` — Update fields on an existing Deal record.
+- `zoho_search_records`: Search records in a Zoho CRM module by criteria or word.
+- `zoho_upsert_lead`: Upsert a Lead record in Zoho CRM.
+- `zoho_log_call`: Log a call activity in Zoho CRM.
+- `zoho_update_deal`: Update fields on an existing Deal record.
 
 ## Environment Variables
 
-- `ZOHO_ACCESS_TOKEN` — Zoho OAuth access token.
-- `ZOHO_REGION` — Region key: `us`, `eu`, or `in` (default `us`).
-- `GIGGY_WEBHOOK_SECRET` — HMAC-SHA256 secret used to verify Giggy webhooks.
+- `ZOHO_ACCESS_TOKEN`: Zoho OAuth access token.
+- `ZOHO_REGION`: Region key: `us`, `eu`, or `in` (default `us`).
+- `GIGGY_WEBHOOK_SECRET`: HMAC-SHA256 secret used to verify Giggy webhooks.
 
 ## Usage
 

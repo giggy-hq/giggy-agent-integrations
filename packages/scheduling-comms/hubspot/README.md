@@ -6,17 +6,17 @@ Status: Contract-tested (mocked responses; live provider qualification separate)
 
 ## Tools
 
-- `hubspot_search_contacts` — Search contacts by email or query string.
-- `hubspot_upsert_contact` — Create or update a contact by email.
-- `hubspot_create_ticket` — Create a support ticket optionally associated with a contact.
-- `hubspot_log_call_engagement` — Log a voice call engagement optionally associated with a contact.
-- `hubspot_update_deal` — Update deal properties by `dealId`.
+- `hubspot_search_contacts`: Search contacts by email or query string.
+- `hubspot_upsert_contact`: Create or update a contact by email.
+- `hubspot_create_ticket`: Create a support ticket optionally associated with a contact.
+- `hubspot_log_call_engagement`: Log a voice call engagement optionally associated with a contact.
+- `hubspot_update_deal`: Update deal properties by `dealId`.
 
 ## Environment Variables
 
-- `HUBSPOT_ACCESS_TOKEN` — HubSpot Private App access token.
-- `HUBSPOT_API_BASE_URL` — Optional override (default `https://api.hubapi.com`).
-- `GIGGY_WEBHOOK_SECRET` — Secret used to verify `x-giggy-signature` headers.
+- `HUBSPOT_ACCESS_TOKEN`: HubSpot Private App access token.
+- `HUBSPOT_API_BASE_URL`: Optional override (default `https://api.hubapi.com`).
+- `GIGGY_WEBHOOK_SECRET`: Secret used to verify `x-giggy-signature` headers.
 
 ## Usage
 

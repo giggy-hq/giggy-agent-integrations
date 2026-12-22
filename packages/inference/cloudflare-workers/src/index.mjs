@@ -1,5 +1,5 @@
 export const DEFAULT_WORKERS_AI_MODEL = '@cf/meta/llama-3.3-70b-instruct-fp8-fast';
-export const DEFAULT_GIGGY_API_BASE = 'https://api.giggy.speech';
+export const DEFAULT_GIGGY_API_BASE = 'https://api.giggy.ai';
 export const DEFAULT_SYSTEM_PROMPT = 'You are a concise, natural-sounding voice assistant powered by Giggy Speech.';
 
 function jsonResponse(data, status = 200) {
@@ -151,11 +151,11 @@ export async function handleGiggyTts(request, env = {}, fetchImpl = globalThis.f
   }
   const base = (env.GIGGY_API_BASE || DEFAULT_GIGGY_API_BASE).replace(/\/$/, '');
   const payload = await request.text();
-  const res = await fetchImpl(`${base}/v1/tts`, {
+  const res = await fetchImpl(`${base}/v1/text-to-speech`, {
     method: 'POST',
     headers: {
       'content-type': request.headers.get('content-type') || 'application/json',
-      authorization: `Bearer ${env.GIGGY_API_KEY}`
+      'xi-api-key': env.GIGGY_API_KEY
     },
     body: payload
   });
@@ -171,11 +171,11 @@ export async function handleGiggyStt(request, env = {}, fetchImpl = globalThis.f
   }
   const base = (env.GIGGY_API_BASE || DEFAULT_GIGGY_API_BASE).replace(/\/$/, '');
   const body = await request.arrayBuffer();
-  const res = await fetchImpl(`${base}/v1/stt`, {
+  const res = await fetchImpl(`${base}/v1/audio/transcriptions`, {
     method: 'POST',
     headers: {
-      'content-type': request.headers.get('content-type') || 'application/octet-stream',
-      authorization: `Bearer ${env.GIGGY_API_KEY}`
+      'content-type': request.headers.get('content-type') || 'audio/wav',
+      'xi-api-key': env.GIGGY_API_KEY
     },
     body
   });

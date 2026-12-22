@@ -12,12 +12,12 @@ Status: Contract-tested (mocked responses; live enterprise CCaaS qualification s
 
 ## Exports
 
-- `parseAudioHookMessage(raw)` — parses AudioHook JSON control frames or binary PCMU frames.
-- `createAudioHookOpenedResponse(options)` — builds the protocol `opened` handshake response selecting PCMU 8 kHz.
-- `createAudioHookPong(options)` — builds the `pong` keepalive response.
-- `createAudioHookDisconnect(options)` — builds a graceful `disconnect` control message.
-- `buildGenesysByocSipConfig(options)` — builds Genesys BYOC SIP trunk configuration.
-- `createGenesysAudioHookSession(options)` — stateful session handler managing sequence numbers, PCMU/PCM16 transcoding, Giggy STT start metadata, and Giggy `ulaw_8000` TTS playback with barge-in.
+- `parseAudioHookMessage(raw)`: parses AudioHook JSON control frames or binary PCMU frames.
+- `createAudioHookOpenedResponse(options)`: builds the protocol `opened` handshake response selecting PCMU 8 kHz.
+- `createAudioHookPong(options)`: builds the `pong` keepalive response.
+- `createAudioHookDisconnect(options)`: builds a graceful `disconnect` control message.
+- `buildGenesysByocSipConfig(options)`: builds Genesys BYOC SIP trunk configuration.
+- `createGenesysAudioHookSession(options)`: stateful session handler managing sequence numbers, PCMU/PCM16 transcoding, Giggy STT start metadata, and Giggy `ulaw_8000` TTS playback with barge-in.
 
 ## Environment Variables
 

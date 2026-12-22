@@ -13,9 +13,9 @@ Status: Contract-tested (mocked responses; live enterprise CCaaS qualification s
 
 ## Exports
 
-- `buildConnectContactFlow(options)` — generates an importable Amazon Connect Contact Flow JSON definition.
-- `handleConnectLambdaEvent(event, options)` — handles Connect Lambda invocations and returns contact attributes.
-- `createConnectGiggyBridge(options)` — KVS/SIP bridge adapter wired to Giggy STT and streaming TTS.
+- `buildConnectContactFlow(options)`: generates an importable Amazon Connect Contact Flow JSON definition.
+- `handleConnectLambdaEvent(event, options)`: handles Connect Lambda invocations and returns contact attributes.
+- `createConnectGiggyBridge(options)`: KVS/SIP bridge adapter wired to Giggy STT and streaming TTS.
 
 ## Environment Variables
 

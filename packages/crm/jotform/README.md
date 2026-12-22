@@ -6,16 +6,16 @@ Status: Contract-tested (mocked responses; live provider qualification separate)
 
 ## Exports & Tools
 
-- `createJotformToolKit(options)` — Returns a `@giggy-integrations/core-tools` toolkit.
-- `parseJotformWebhookToAgentContext(payload)` — Normalizes a Jotform webhook payload (`rawRequest` JSON string or `answers` object) into structured Giggy Voice Agent context.
-- `jotform_get_submission` — Fetch a single Jotform submission by `submission_id`.
-- `jotform_list_form_submissions` — List submissions for a given `form_id`.
+- `createJotformToolKit(options)`: Returns a `@giggy-integrations/core-tools` toolkit.
+- `parseJotformWebhookToAgentContext(payload)`: Normalizes a Jotform webhook payload (`rawRequest` JSON string or `answers` object) into structured Giggy Voice Agent context.
+- `jotform_get_submission`: Fetch a single Jotform submission by `submission_id`.
+- `jotform_list_form_submissions`: List submissions for a given `form_id`.
 
 ## Environment Variables
 
-- `JOTFORM_API_KEY` — Jotform API key.
-- `JOTFORM_BASE_URL` — API base URL (default `https://api.jotform.com`).
-- `GIGGY_WEBHOOK_SECRET` — HMAC-SHA256 secret used to verify Giggy webhooks.
+- `JOTFORM_API_KEY`: Jotform API key.
+- `JOTFORM_BASE_URL`: API base URL (default `https://api.jotform.com`).
+- `GIGGY_WEBHOOK_SECRET`: HMAC-SHA256 secret used to verify Giggy webhooks.
 
 ## Usage
 

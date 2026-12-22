@@ -13,9 +13,9 @@ Giggy Voice Agent Make scenario blueprint and webhook adapter, linking to the ex
 
 | Variable | Required | Default | Description |
 | --- | --- | --- | --- |
-| `MAKE_WEBHOOK_URL` | For live triggers | — | Default Make Custom Webhook URL |
+| `MAKE_WEBHOOK_URL` | For live triggers |: | Default Make Custom Webhook URL |
 | `MAKE_EXAMPLE_REFERENCE` | No | `giggy-examples/make` | Reference path to existing Make example |
-| `GIGGY_WEBHOOK_SECRET` | Recommended | — | HMAC-SHA256 secret for `x-giggy-signature` |
+| `GIGGY_WEBHOOK_SECRET` | Recommended |: | HMAC-SHA256 secret for `x-giggy-signature` |
 | `PORT` | No | `8792` | HTTP server port |
 
 ## Usage
@@ -34,9 +34,9 @@ const blueprint = buildMakeScenarioBlueprint({
 
 ## Tools
 
-- `trigger_make_webhook` — POST a normalized Giggy Voice Agent event to a Make Custom Webhook
-- `normalize_make_payload` — Convert a raw Giggy event into flat Make scenario fields
-- `get_make_blueprint` — Return the exportable Make scenario blueprint JSON
+- `trigger_make_webhook`: POST a normalized Giggy Voice Agent event to a Make Custom Webhook
+- `normalize_make_payload`: Convert a raw Giggy event into flat Make scenario fields
+- `get_make_blueprint`: Return the exportable Make scenario blueprint JSON
 
 ## Tests
 

@@ -6,16 +6,16 @@ Status: Contract-tested (mocked responses; live provider qualification separate)
 
 ## Tools
 
-- `supabase_query_table` — Query rows from a PostgREST table with optional select, filter, and limit.
-- `supabase_insert_row` — Insert a row into a PostgREST table.
-- `supabase_match_knowledge` — Call a pgvector RPC (`match_documents` by default) for RAG retrieval.
+- `supabase_query_table`: Query rows from a PostgREST table with optional select, filter, and limit.
+- `supabase_insert_row`: Insert a row into a PostgREST table.
+- `supabase_match_knowledge`: Call a pgvector RPC (`match_documents` by default) for RAG retrieval.
 
 ## Environment Variables
 
-- `SUPABASE_URL` — Project URL (e.g. `https://example-project.supabase.co`).
-- `SUPABASE_SERVICE_ROLE_KEY` — Service role key for server-side requests.
-- `SUPABASE_SESSION_LOG_TABLE` — Table used by the `session.completed` logger (default `giggy_sessions`).
-- `GIGGY_WEBHOOK_SECRET` — Secret used to verify `x-giggy-signature` headers.
+- `SUPABASE_URL`: Project URL (e.g. `https://example-project.supabase.co`).
+- `SUPABASE_SERVICE_ROLE_KEY`: Service role key for server-side requests.
+- `SUPABASE_SESSION_LOG_TABLE`: Table used by the `session.completed` logger (default `giggy_sessions`).
+- `GIGGY_WEBHOOK_SECRET`: Secret used to verify `x-giggy-signature` headers.
 
 ## Usage
 

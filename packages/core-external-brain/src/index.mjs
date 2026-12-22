@@ -168,7 +168,9 @@ export function createOpenAICompatibleBrainServer({
       });
 
       const controller = new AbortController();
-      req.on('close', () => controller.abort());
+      res.on('close', () => {
+        if (!res.writableEnded) controller.abort();
+      });
 
       try {
         const upstream = await forwardOpenAIStream({

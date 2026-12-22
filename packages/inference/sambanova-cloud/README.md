@@ -8,10 +8,10 @@ SambaNova Cloud External Brain adapter for Giggy Voice Agents using OpenAI-compa
 
 | Variable | Required | Default | Description |
 | --- | --- | --- | --- |
-| `SAMBANOVA_API_KEY` | Yes | — | API key from SambaNova Cloud |
+| `SAMBANOVA_API_KEY` | Yes |: | API key from SambaNova Cloud |
 | `SAMBANOVA_BASE_URL` | No | `https://api.sambanova.ai/v1` | OpenAI-compatible base URL |
 | `SAMBANOVA_MODEL` | No | `Meta-Llama-3.3-70B-Instruct` | Default chat completion model |
-| `GIGGY_BRAIN_SECRET` | No | — | Optional Bearer token required on incoming Giggy requests |
+| `GIGGY_BRAIN_SECRET` | No |: | Optional Bearer token required on incoming Giggy requests |
 | `PORT` | No | `8789` | HTTP server port |
 
 ## Usage
@@ -29,9 +29,9 @@ server.listen(Number(process.env.PORT || 8789));
 
 ## Endpoints
 
-- `GET /health` — Health check returning provider metadata and default model
-- `POST /v1/chat/completions` — OpenAI-compatible streaming/non-streaming proxy
-- `POST /giggy/respond` — Giggy Voice Agent alias accepting `transcript` or `messages`
+- `GET /health`: Health check returning provider metadata and default model
+- `POST /v1/chat/completions`: OpenAI-compatible streaming/non-streaming proxy
+- `POST /giggy/respond`: Giggy Voice Agent alias accepting `transcript` or `messages`
 
 ## Tests
 

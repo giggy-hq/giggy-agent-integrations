@@ -6,16 +6,16 @@ Status: Contract-tested (mocked responses; live provider qualification separate)
 
 ## Tools
 
-- `calcom_get_slots` — Fetch available booking slots for an event type.
-- `calcom_create_booking` — Create a new booking for an attendee.
-- `calcom_reschedule_booking` — Reschedule an existing booking by UID.
-- `calcom_cancel_booking` — Cancel an existing booking by UID.
+- `calcom_get_slots`: Fetch available booking slots for an event type.
+- `calcom_create_booking`: Create a new booking for an attendee.
+- `calcom_reschedule_booking`: Reschedule an existing booking by UID.
+- `calcom_cancel_booking`: Cancel an existing booking by UID.
 
 ## Environment Variables
 
-- `CALCOM_API_KEY` — Cal.com API key.
-- `CALCOM_API_BASE_URL` — Optional override (default `https://api.cal.com/v2`).
-- `GIGGY_WEBHOOK_SECRET` — Secret used to verify `x-giggy-signature` headers.
+- `CALCOM_API_KEY`: Cal.com API key.
+- `CALCOM_API_BASE_URL`: Optional override (default `https://api.cal.com/v2`).
+- `GIGGY_WEBHOOK_SECRET`: Secret used to verify `x-giggy-signature` headers.
 
 ## Usage
 

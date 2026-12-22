@@ -6,17 +6,17 @@ Status: Contract-tested (mocked responses; live provider qualification separate)
 
 ## Tools
 
-- `salesforce_lookup_contact` — Look up a Contact via SOQL by `email`, `phone`, or `name`.
-- `salesforce_create_lead` — Create a Salesforce Lead record.
-- `salesforce_create_case` — Create a Salesforce Case record.
-- `salesforce_log_call_activity` — Log a completed call as a Salesforce Task (`TaskSubtype: 'Call'`).
+- `salesforce_lookup_contact`: Look up a Contact via SOQL by `email`, `phone`, or `name`.
+- `salesforce_create_lead`: Create a Salesforce Lead record.
+- `salesforce_create_case`: Create a Salesforce Case record.
+- `salesforce_log_call_activity`: Log a completed call as a Salesforce Task (`TaskSubtype: 'Call'`).
 
 ## Environment Variables
 
-- `SALESFORCE_INSTANCE_URL` — Salesforce instance URL (e.g. `https://your-instance.my.salesforce.com`).
-- `SALESFORCE_ACCESS_TOKEN` — OAuth bearer access token.
-- `SALESFORCE_API_VERSION` — REST API version (default `v60.0`).
-- `GIGGY_WEBHOOK_SECRET` — HMAC-SHA256 secret used to verify Giggy webhooks.
+- `SALESFORCE_INSTANCE_URL`: Salesforce instance URL (e.g. `https://your-instance.my.salesforce.com`).
+- `SALESFORCE_ACCESS_TOKEN`: OAuth bearer access token.
+- `SALESFORCE_API_VERSION`: REST API version (default `v60.0`).
+- `GIGGY_WEBHOOK_SECRET`: HMAC-SHA256 secret used to verify Giggy webhooks.
 
 ## Usage
 

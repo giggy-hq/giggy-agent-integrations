@@ -6,16 +6,16 @@ Status: Contract-tested (mocked responses; live provider qualification separate)
 
 ## Tools
 
-- `slack_post_message` — Post a plain-text or Block Kit message to a Slack channel.
-- `slack_lookup_user_by_email` — Resolve a Slack user profile by email address.
-- `slack_post_call_summary` — Post a formatted Block Kit voice call summary to a channel.
+- `slack_post_message`: Post a plain-text or Block Kit message to a Slack channel.
+- `slack_lookup_user_by_email`: Resolve a Slack user profile by email address.
+- `slack_post_call_summary`: Post a formatted Block Kit voice call summary to a channel.
 
 ## Environment Variables
 
-- `SLACK_BOT_TOKEN` — Slack Bot User OAuth Token (`chat:write`, `users:read.email`).
-- `SLACK_DEFAULT_CHANNEL` — Optional default channel ID for call summaries and webhooks.
-- `SLACK_API_BASE_URL` — Optional override (default `https://slack.com/api`).
-- `GIGGY_WEBHOOK_SECRET` — Secret used to verify `x-giggy-signature` headers.
+- `SLACK_BOT_TOKEN`: Slack Bot User OAuth Token (`chat:write`, `users:read.email`).
+- `SLACK_DEFAULT_CHANNEL`: Optional default channel ID for call summaries and webhooks.
+- `SLACK_API_BASE_URL`: Optional override (default `https://slack.com/api`).
+- `GIGGY_WEBHOOK_SECRET`: Secret used to verify `x-giggy-signature` headers.
 
 ## Usage
 

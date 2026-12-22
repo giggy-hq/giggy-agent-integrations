@@ -6,18 +6,18 @@ Status: Contract-tested (mocked responses; live provider qualification separate)
 
 ## Tools
 
-- `servicenow_get_incident` — Retrieve an incident by `sys_id` or `number`.
-- `servicenow_create_incident` — Create a new incident record.
-- `servicenow_update_incident` — Update an existing incident by `sys_id`.
-- `servicenow_lookup_user` — Look up a user in `sys_user` by email, user name, or phone.
+- `servicenow_get_incident`: Retrieve an incident by `sys_id` or `number`.
+- `servicenow_create_incident`: Create a new incident record.
+- `servicenow_update_incident`: Update an existing incident by `sys_id`.
+- `servicenow_lookup_user`: Look up a user in `sys_user` by email, user name, or phone.
 
 ## Environment Variables
 
-- `SERVICENOW_INSTANCE_URL` — ServiceNow instance URL.
-- `SERVICENOW_USERNAME` — Username for Basic Auth.
-- `SERVICENOW_PASSWORD` — Password for Basic Auth.
-- `SERVICENOW_BEARER_TOKEN` — Optional OAuth bearer token (takes precedence over Basic Auth).
-- `GIGGY_WEBHOOK_SECRET` — HMAC-SHA256 secret used to verify Giggy webhooks.
+- `SERVICENOW_INSTANCE_URL`: ServiceNow instance URL.
+- `SERVICENOW_USERNAME`: Username for Basic Auth.
+- `SERVICENOW_PASSWORD`: Password for Basic Auth.
+- `SERVICENOW_BEARER_TOKEN`: Optional OAuth bearer token (takes precedence over Basic Auth).
+- `GIGGY_WEBHOOK_SECRET`: HMAC-SHA256 secret used to verify Giggy webhooks.
 
 ## Usage
 

@@ -87,11 +87,11 @@ export function createGroqBrainServer({
 
 export function startGroqBrainServer({ port = Number(process.env.PORT || 8787), ...options } = {}) {
   const server = createGroqBrainServer({
+    ...options,
     apiKey: options.apiKey ?? process.env.GROQ_API_KEY,
     baseUrl: options.baseUrl ?? process.env.GROQ_BASE_URL ?? GROQ_BASE_URL,
     defaultModel: options.defaultModel ?? process.env.GROQ_MODEL ?? GROQ_DEFAULT_MODEL,
-    authSecret: options.authSecret ?? process.env.GIGGY_BRAIN_SECRET,
-    ...options
+    authSecret: options.authSecret ?? process.env.GIGGY_BRAIN_SECRET
   });
   return new Promise((resolve) => {
     server.listen(port, () => resolve(server));

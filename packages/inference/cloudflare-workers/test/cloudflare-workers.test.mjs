@@ -80,11 +80,11 @@ test('Workers AI binding streams SSE response when UPSTREAM_BASE_URL is unset', 
   assert.match(text, /Edge hi/);
 });
 
-test('Giggy TTS and STT gateway routes forward Bearer key to Giggy API base', async () => {
+test('Giggy TTS and STT gateway routes forward xi-api-key to canonical Giggy API endpoints', async () => {
   const calls = [];
   const mockFetch = async (url, init) => {
-    calls.push({ url, auth: init.headers.authorization });
-    if (url.endsWith('/v1/tts')) {
+    calls.push({ url, apiKey: init.headers['xi-api-key'] });
+    if (url.endsWith('/v1/text-to-speech')) {
       return new Response(new Uint8Array([1, 2, 3]), { status: 200, headers: { 'content-type': 'audio/mpeg' } });
     }
     return new Response(JSON.stringify({ transcript: 'hello world' }), {
@@ -93,7 +93,7 @@ test('Giggy TTS and STT gateway routes forward Bearer key to Giggy API base', as
     });
   };
   const handler = createWorkerFetch(mockFetch);
-  const env = { GIGGY_API_KEY: 'test-placeholder', GIGGY_API_BASE: 'https://mock.giggy.speech' };
+  const env = { GIGGY_API_KEY: 'test-placeholder', GIGGY_API_BASE: 'https://mock.giggy.ai' };
 
   const ttsRes = await handler(
     new Request('https://edge.example.com/giggy/tts', {
@@ -119,6 +119,10 @@ test('Giggy TTS and STT gateway routes forward Bearer key to Giggy API base', as
   assert.equal(sttBody.transcript, 'hello world');
   assert.deepEqual(
     calls.map((c) => c.url),
-    ['https://mock.giggy.speech/v1/tts', 'https://mock.giggy.speech/v1/stt']
+    ['https://mock.giggy.ai/v1/text-to-speech', 'https://mock.giggy.ai/v1/audio/transcriptions']
+  );
+  assert.deepEqual(
+    calls.map((c) => c.apiKey),
+    ['test-placeholder', 'test-placeholder']
   );
 });
