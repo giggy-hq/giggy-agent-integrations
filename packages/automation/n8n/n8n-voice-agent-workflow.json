@@ -52,6 +52,58 @@
         "respondWith": "json",
         "responseBody": "={{ { ok: true, reply: $json.reply || 'Processed by n8n' } }}"
       }
+    },
+    {
+      "id": "sticky-overview",
+      "name": "Sticky Note - Overview & Setup",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [-220, 120],
+      "parameters": {
+        "content": "## Handle Giggy Voice Agent Webhooks\n\nReceive lifecycle webhooks from a **Giggy Voice Agent**, normalize the payload, run a Giggy speech action, and return a JSON response back to the call.\n\n### Prerequisites\n- A [Giggy](https://giggy.ai) account and API key\n- The **`n8n-nodes-giggy`** community node installed\n\n### Setup\n1. Open **Giggy Speech Action** and select your **Giggy API** credential.\n2. Activate this workflow and copy the **Production URL** from **Giggy Webhook Trigger**.\n3. Paste that URL into your Giggy Voice Agent webhook settings.\n4. *(Optional)* Add Header Auth on the Webhook node for production security.",
+        "height": 460,
+        "width": 400,
+        "color": 5
+      }
+    },
+    {
+      "id": "sticky-receive",
+      "name": "Sticky Note - Receive & Normalize",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [200, 120],
+      "parameters": {
+        "content": "### 1. Receive & Normalize Webhook\n- **Giggy Webhook Trigger** listens for `POST /webhook/giggy-voice-agent` events and waits for the response node.\n- **Normalize Giggy Event** extracts `event`, `session_id`, and `transcript` with safe fallback defaults.",
+        "height": 360,
+        "width": 440,
+        "color": 7
+      }
+    },
+    {
+      "id": "sticky-respond",
+      "name": "Sticky Note - Speech Action & Reply",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [680, 120],
+      "parameters": {
+        "content": "### 2. Run Giggy Action & Respond\n- **Giggy Speech Action** sends the normalized `session_id` and `transcript` to Giggy using your **Giggy API** credential.\n- **Respond to Giggy** returns `{ ok: true, reply }` as JSON back to the active webhook caller.",
+        "height": 360,
+        "width": 440,
+        "color": 4
+      }
+    },
+    {
+      "id": "sticky-tips",
+      "name": "Sticky Note - Customization & Security",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [200, 500],
+      "parameters": {
+        "content": "### Tip: Customize & Secure Before Going Live\n- Insert your own **AI / LLM, CRM lookup, or database nodes** between **Normalize Giggy Event** and **Giggy Speech Action** to tailor replies per caller.\n- For production deployments, enable **Header Auth** (Bearer token) on **Giggy Webhook Trigger** and verify the `x-giggy-signature` header.",
+        "height": 150,
+        "width": 920,
+        "color": 1
+      }
     }
   ],
   "connections": {
